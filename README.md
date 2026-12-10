@@ -18,7 +18,7 @@ Usage of ./lastfmSocials:
 
 ## Config
 
-For last.fm get your key and secret at: https://www.last.fm/api/account/create (more about their API at: https://www.last.fm/api)
+For last.fm get your key and secret at: https://www.last.fm/api/account/create (more about their API at: https://www.last.fm/api) - *note: as of 1 Dec 2026 you need a pro last.fm account to access the API.*
 
 At $HOME/.config/lastfmSocials you should have a secrets.json file that looks like:
 
