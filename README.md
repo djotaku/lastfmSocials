@@ -1,5 +1,7 @@
 # lastfmSocials
 
+*note: This repo archived as of 14 Dec. I have moved on to supporting both listenbrainz and last.fm at: [MusicStatstoSocials](https://code.ericmesa.com/djotaku/MusicStatstoSocials)*
+
 Post your last.fm artists' listened stats to your favorite social media sites.
 
 ## Usage
